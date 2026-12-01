@@ -766,7 +766,8 @@ def main() -> None:
                         ).fit(X=x_trn, y=y_trn, groups=g_trn)
                         total_best_params.append(search.best_params_)
                         for k, v in search.best_params_.items():
-                            logging.info(f" -> {k}: {v:.2f}")
+                            value = f"{v:.4f}" if isinstance(v, (float, np.floating)) else str(v)
+                            logging.info(f" -> {k}: {value}")
                         estimator = search.best_estimator_
                     else:
                         estimator = raw_estimator.fit(X=x_trn, y=y_trn)
