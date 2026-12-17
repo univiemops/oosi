@@ -4,7 +4,7 @@ ANALYSIS_NAME: wine
 
 # Specify path to data
 # Valid options: path to and name of .xlsx data file
-PATH_TO_DATA: ../sample_data/wine_20240806.xlsx
+PATH_TO_DATA: ../data/sample_data_wine_20240806.xlsx
 
 # Specify sheet name
 # Valid options: sheet name in .xlsx file 

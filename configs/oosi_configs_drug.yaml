@@ -4,7 +4,7 @@ ANALYSIS_NAME: drug
 
 # Specify path to data
 # Valid options: path to and name of .xlsx data file
-PATH_TO_DATA: ../sample_data/drug_20250116.xlsx
+PATH_TO_DATA: ../data/sample_data_drug_20250116.xlsx
 
 # Specify sheet name
 # Valid options: sheet name in .xlsx file 
